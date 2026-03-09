@@ -1,4 +1,3 @@
-# The-GitHub-Ecosystem-A-Complete-Guide
 # 🐙 The GitHub Ecosystem Explained
 
 A comprehensive guide to the different platforms and services under the GitHub umbrella.
